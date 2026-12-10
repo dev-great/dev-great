@@ -89,13 +89,7 @@
 </tbody>
 </table>
 
-#### Top languages
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bars/split-dark.svg" /><img src="./assets/bars/split-light.svg" width="600" height="10" alt="" /></picture>
-
-<p>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" height="22" align="top" alt="" />&nbsp; <b>CSS</b> <sub>34%</sub> &nbsp;&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" height="22" align="top" alt="" />&nbsp; <b>Dart</b> <sub>25%</sub> &nbsp;&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" height="22" align="top" alt="" />&nbsp; <b>Python</b> <sub>20%</sub> &nbsp;&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" height="22" align="top" alt="" />&nbsp; <b>HTML</b> <sub>11%</sub> &nbsp;&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" height="22" align="top" alt="" />&nbsp; <b>JavaScript</b> <sub>9%</sub>
-</p>
 <!-- analytics:end -->
 
 ## Right now
