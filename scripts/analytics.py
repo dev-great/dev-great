@@ -137,20 +137,27 @@ def block(data):
     kpi_row = [cell(f'<h3>{ic}&nbsp; {num}</h3>\n<b>{label}</b><br/>\n<sub>{sub}</sub><br/>\n<img src="./assets/icons/spacer.svg" width="170" height="1" alt="" />', '25%', top_space=False)
                for ic, num, label, sub in kpis]
 
-    lang_cells = []
-    for name, pct in data['langs']:
-        for t in THEMES:
-            write_bar(name, pct, t)
-        logo = f'<img src="{DEVICON}{LANG_ICONS[name]}.svg" height="22" align="top" alt="" />&nbsp; ' if name in LANG_ICONS else ''
-        bar = themed(f'./assets/bars/{slug(name)}-light.svg', f'./assets/bars/{slug(name)}-dark.svg',
-                     f'width="230" height="6" alt="{pct}%"')
-        lang_cells.append(cell(f'{logo}<b>{name}</b> &nbsp;<sub>{pct}%</sub><br/>\n{bar}', '33%'))
-    while len(lang_cells) % 3:
-        lang_cells.append('<td width="33%"></td>')
-    lang_rows = [lang_cells[i:i + 3] for i in range(0, len(lang_cells), 3)]
+    # one bar split by language, coloured to match each logo, then a row of logos with percentages
+    for th, c in THEMES.items():
+        x, rects = 0.0, []
+        total = sum(p for _, p in data['langs']) or 1
+        for name, pct in data['langs']:
+            w = 600 * pct / total
+            color = LOGO_COLORS.get(name, '#8b949e')
+            color = c['ink'] if color == 'ink' else color
+            rects.append(f'<rect x="{x:.1f}" width="{w:.1f}" height="10" fill="{color}"/>')
+            x += w
+        os.makedirs(os.path.join(ROOT, 'assets', 'bars'), exist_ok=True)
+        with open(os.path.join(ROOT, 'assets', 'bars', f'split-{th}.svg'), 'w') as f:
+            f.write('<svg xmlns="http://www.w3.org/2000/svg" width="600" height="10" viewBox="0 0 600 10">' + ''.join(rects) + '</svg>')
+    legend = ' &nbsp;&nbsp;&nbsp; '.join(
+        (f'<img src="{DEVICON}{LANG_ICONS[name]}.svg" height="22" align="top" alt="" />&nbsp; ' if name in LANG_ICONS else '')
+        + f'<b>{name}</b> <sub>{pct}%</sub>' for name, pct in data['langs'])
+    langs_html = (themed('./assets/bars/split-light.svg', './assets/bars/split-dark.svg', 'width="600" height="10" alt=""')
+                  + f'\n\n<p>\n{legend}\n</p>')
 
     return '\n'.join(['<!-- analytics:start -->', table([kpi_row]), '', '#### Top languages', '',
-                      table(lang_rows), '<!-- analytics:end -->'])
+                      langs_html, '<!-- analytics:end -->'])
 
 
 def update_readme(data):

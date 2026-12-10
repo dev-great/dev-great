@@ -15,109 +15,37 @@
 <img src="https://komarev.com/ghpvc/?username=dev-great&color=0F6E56&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
-## Where I work
-
-<table>
-<tbody>
-<tr>
-<td width="50%" valign="top">
-<dl><dt></dt><dd>
-<a href="https://usegrro.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logos/grro-dark.png" /><img src="./assets/logos/grro-light.png" height="26" alt="Grro" /></picture></a><br/>
-<b>Grro Cloud · CEO &amp; Founder</b>
-<p>A cloud platform built for Africa. Deploy from GitHub, GitLab, Bitbucket or a Docker image, and Grro runs and scales your app on in-country infrastructure, with AI that explains your logs and traffic in plain language.</p>
-</dd></dl>
-</td>
-<td width="50%" valign="top">
-<dl><dt></dt><dd>
-<a href="https://www.macgrouptech.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/logos/macgroup-dark.png" /><img src="./assets/logos/macgroup-light.png" height="30" alt="MacGroup" /></picture></a><br/>
-<b>MacGroup Technologies · CEO</b>
-<p>A service-based technology company with offices in Las Vegas (United States), Lagos (Nigeria) and Kigali (Rwanda). We design and build web, mobile and cloud platforms for clients across many industries.</p>
-</dd></dl>
-</td>
-</tr>
-</tbody>
-</table>
-
 ## What I do
 
-<table>
-<tbody>
-<tr>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" height="24" alt="Flutter" title="Flutter" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" height="24" alt="Dart" title="Dart" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" height="24" alt="React" title="React" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" height="24" alt="TypeScript" title="TypeScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" height="24" alt="Next.js" title="Next.js" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" height="24" alt="Tailwind CSS" title="Tailwind CSS" /><br/>
-<b>Mobile and web</b>
+<details>
+<summary><b>Mobile and web</b>&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" height="22" alt="Flutter" title="Flutter" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" height="22" alt="Dart" title="Dart" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" height="22" alt="React" title="React" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" height="22" alt="TypeScript" title="TypeScript" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" height="22" alt="Next.js" title="Next.js" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" height="22" alt="Tailwind CSS" title="Tailwind CSS" /></summary>
 <p>Production Flutter apps for iOS and Android, plus React and Next.js platforms from marketing sites to dashboards.</p>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" height="24" alt="Python" title="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/django/django-plain.svg" height="24" alt="Django" title="Django" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" height="24" alt="FastAPI" title="FastAPI" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original-wordmark.svg" height="24" alt="Go" title="Go" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rust/rust-original.svg" height="24" alt="Rust" title="Rust" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/graphql/graphql-plain.svg" height="24" alt="GraphQL" title="GraphQL" /><br/>
-<b>Backends and APIs</b>
+</details>
+
+<details>
+<summary><b>Backends and APIs</b>&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" height="22" alt="Python" title="Python" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/django/django-plain.svg" height="22" alt="Django" title="Django" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" height="22" alt="FastAPI" title="FastAPI" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/go/go-original-wordmark.svg" height="22" alt="Go" title="Go" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/rust/rust-original.svg" height="22" alt="Rust" title="Rust" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/graphql/graphql-plain.svg" height="22" alt="GraphQL" title="GraphQL" /></summary>
 <p>Django REST, FastAPI, Go and Rust services, with gRPC and GraphQL APIs built to scale.</p>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="24" alt="AWS" title="AWS" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" height="24" alt="Docker" title="Docker" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-plain.svg" height="24" alt="Kubernetes" title="Kubernetes" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nginx/nginx-original.svg" height="24" alt="Nginx" title="Nginx" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vercel/vercel-original.svg" height="24" alt="Vercel" title="Vercel" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" height="24" alt="GitHub Actions" title="GitHub Actions" /><br/>
-<b>Cloud and DevOps</b>
+</details>
+
+<details>
+<summary><b>Cloud and DevOps</b>&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="22" alt="AWS" title="AWS" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" height="22" alt="Docker" title="Docker" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kubernetes/kubernetes-plain.svg" height="22" alt="Kubernetes" title="Kubernetes" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nginx/nginx-original.svg" height="22" alt="Nginx" title="Nginx" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vercel/vercel-original.svg" height="22" alt="Vercel" title="Vercel" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/githubactions/githubactions-original.svg" height="22" alt="GitHub Actions" title="GitHub Actions" /></summary>
 <p>Containers, Kubernetes and CI pipelines on AWS, Vercel, Railway and Heroku.</p>
-</dd></dl>
-</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" height="24" alt="PostgreSQL" title="PostgreSQL" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" height="24" alt="MongoDB" title="MongoDB" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" height="24" alt="Redis" title="Redis" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/elasticsearch/elasticsearch-original.svg" height="24" alt="Elasticsearch" title="Elasticsearch" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/prometheus/prometheus-original.svg" height="24" alt="Prometheus" title="Prometheus" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/grafana/grafana-original.svg" height="24" alt="Grafana" title="Grafana" /><br/>
-<b>Data and monitoring</b>
+</details>
+
+<details>
+<summary><b>Data and monitoring</b>&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" height="22" alt="PostgreSQL" title="PostgreSQL" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" height="22" alt="MongoDB" title="MongoDB" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redis/redis-original.svg" height="22" alt="Redis" title="Redis" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/elasticsearch/elasticsearch-original.svg" height="22" alt="Elasticsearch" title="Elasticsearch" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/prometheus/prometheus-original.svg" height="22" alt="Prometheus" title="Prometheus" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/grafana/grafana-original.svg" height="22" alt="Grafana" title="Grafana" /></summary>
 <p>Data stores on PostgreSQL, MongoDB and Redis, search on Elasticsearch, and monitoring with Prometheus and Grafana.</p>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/unity/unity-original.svg" height="24" alt="Unity" title="Unity" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/blender/blender-original.svg" height="24" alt="Blender" title="Blender" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/android/android-original.svg" height="24" alt="Android" title="Android" /><br/>
-<b>Games and 3D</b>
+</details>
+
+<details>
+<summary><b>Games and 3D</b>&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/unity/unity-original.svg" height="22" alt="Unity" title="Unity" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/blender/blender-original.svg" height="22" alt="Blender" title="Blender" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/android/android-original.svg" height="22" alt="Android" title="Android" /></summary>
 <p>Android games and VR experiences built in Unity and Blender.</p>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" height="24" alt="Git" title="Git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" height="24" alt="GitHub" title="GitHub" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" height="24" alt="Figma" title="Figma" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" height="24" alt="Postman" title="Postman" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" height="24" alt="Linux" title="Linux" /><br/>
-<b>Tools and leadership</b>
+</details>
+
+<details>
+<summary><b>Tools and leadership</b>&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" height="22" alt="Git" title="Git" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" height="22" alt="GitHub" title="GitHub" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg" height="22" alt="Figma" title="Figma" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" height="22" alt="Postman" title="Postman" />&nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linux/linux-original.svg" height="22" alt="Linux" title="Linux" /></summary>
 <p>Figma, Postman, Git and Linux daily, and leading delivery teams across three countries.</p>
-</dd></dl>
-</td>
-</tr>
-</tbody>
-</table>
+</details>
 
 ## GitHub analytics
 
@@ -163,47 +91,11 @@
 
 #### Top languages
 
-<table>
-<tbody>
-<tr>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" height="22" align="top" alt="" />&nbsp; <b>CSS</b> &nbsp;<sub>34%</sub><br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bars/css-dark.svg" /><img src="./assets/bars/css-light.svg" width="230" height="6" alt="34%" /></picture>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" height="22" align="top" alt="" />&nbsp; <b>Dart</b> &nbsp;<sub>25%</sub><br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bars/dart-dark.svg" /><img src="./assets/bars/dart-light.svg" width="230" height="6" alt="25%" /></picture>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" height="22" align="top" alt="" />&nbsp; <b>Python</b> &nbsp;<sub>20%</sub><br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bars/python-dark.svg" /><img src="./assets/bars/python-light.svg" width="230" height="6" alt="20%" /></picture>
-</dd></dl>
-</td>
-</tr>
-</tbody>
-<tbody>
-<tr>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" height="22" align="top" alt="" />&nbsp; <b>HTML</b> &nbsp;<sub>11%</sub><br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bars/html-dark.svg" /><img src="./assets/bars/html-light.svg" width="230" height="6" alt="11%" /></picture>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" height="22" align="top" alt="" />&nbsp; <b>JavaScript</b> &nbsp;<sub>9%</sub><br/>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bars/javascript-dark.svg" /><img src="./assets/bars/javascript-light.svg" width="230" height="6" alt="9%" /></picture>
-</dd></dl>
-</td>
-<td width="33%"></td>
-</tr>
-</tbody>
-</table>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/bars/split-dark.svg" /><img src="./assets/bars/split-light.svg" width="600" height="10" alt="" /></picture>
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" height="22" align="top" alt="" />&nbsp; <b>CSS</b> <sub>34%</sub> &nbsp;&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" height="22" align="top" alt="" />&nbsp; <b>Dart</b> <sub>25%</sub> &nbsp;&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" height="22" align="top" alt="" />&nbsp; <b>Python</b> <sub>20%</sub> &nbsp;&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" height="22" align="top" alt="" />&nbsp; <b>HTML</b> <sub>11%</sub> &nbsp;&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" height="22" align="top" alt="" />&nbsp; <b>JavaScript</b> <sub>9%</sub>
+</p>
 <!-- analytics:end -->
 
 ## Right now
@@ -212,33 +104,3 @@
 - Leading **MacGroup Technologies** as CEO
 - Building a **VR game in Unity**
 - Learning **Rust**
-
-## Beyond the code
-
-<table>
-<tbody>
-<tr>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/pin-dark.svg" /><img src="./assets/icons/pin-light.svg" height="24" alt="" /></picture><br/>
-<b>Based in</b>
-<p>Kigali, Rwanda, working with teams and clients across Africa, the United States and Europe.</p>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<img src="./assets/icons/handshake.svg" height="24" alt="" /><br/>
-<b>Open to</b>
-<p>Remote roles, consulting work, new partnerships and speaking on software, cloud and building strong teams.</p>
-</dd></dl>
-</td>
-<td width="33%" valign="top">
-<dl><dt></dt><dd>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/gamepad-dark.svg" /><img src="./assets/icons/gamepad-light.svg" height="24" alt="" /></picture><br/>
-<b>Off the clock</b>
-<p>A gamer, a guitarist and a curious tech explorer, with the occasional appearance as a TV speaker.</p>
-</dd></dl>
-</td>
-</tr>
-</tbody>
-</table>
